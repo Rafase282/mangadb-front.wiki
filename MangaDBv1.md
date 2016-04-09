@@ -1,1 +1,6 @@
-This version uses materialize instead of boostrap.
+## Technologies Used
+
+* Boostrap
+* Javascript
+* Node.js
+* Jade
